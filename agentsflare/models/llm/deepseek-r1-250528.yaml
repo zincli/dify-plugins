@@ -1,0 +1,30 @@
+model: deepseek-r1-250528
+label:
+  en_US: deepseek-r1-250528
+model_type: llm
+features:
+  - agent-thought
+  - tool-call
+  - stream-tool-call
+model_properties:
+  mode: chat
+  context_size: 200000
+parameter_rules:
+  - name: temperature
+    use_template: temperature
+  - name: top_p
+    use_template: top_p
+  - name: frequency_penalty
+    use_template: frequency_penalty
+  - name: presence_penalty
+    use_template: presence_penalty
+  - name: max_tokens
+    use_template: max_tokens
+    default: 4096
+    min: 1
+    max: 32000
+pricing:
+  input: '1.35'
+  output: '5.4'
+  unit: '0.000001'
+  currency: USD

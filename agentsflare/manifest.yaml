@@ -1,0 +1,32 @@
+version: 0.0.1
+type: plugin
+author: agentsflare
+name: agentsflare
+label:
+  en_US: AgentsFlare
+  zh_Hans: AgentsFlare
+description:
+  en_US: AgentsFlare model provider — use your AgentsFlare Virtual Key to access aggregated LLM chat models through AgentsFlare's OpenAI-compatible gateway.
+  zh_Hans: AgentsFlare 模型提供商 —— 使用 AgentsFlare 虚拟密钥（Virtual Key），通过 OpenAI 兼容网关接入聚合的大语言模型对话能力。
+icon: icon.svg
+resource:
+  memory: 1048576
+  permission:
+    model:
+      enabled: true
+      llm: true
+plugins:
+  models:
+    - provider/agentsflare.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+created_at: 2026-06-16T00:00:00Z
+privacy: PRIVACY.md
